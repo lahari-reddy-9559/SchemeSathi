@@ -1,0 +1,1107 @@
+Build a complete, polished, responsive frontend for a college project called:
+
+# CivicGuide AI
+
+### An AI-Powered Citizen Services and Government Scheme Assistant
+
+## IMPORTANT SCOPE
+
+Build **ONLY the frontend** at this stage.
+
+Do NOT build or integrate:
+
+* Backend
+* Flask/Django
+* MongoDB/MySQL
+* Real authentication
+* Real AI APIs
+* IBM watsonx Assistant APIs
+* Translation APIs
+* Government APIs
+* External databases
+* Payment systems
+
+Use **mock/static data** wherever functionality is required.
+
+The frontend should be designed so that a backend and AI service can easily be integrated later. Keep API/service logic separated from UI components.
+
+---
+
+# 1. TECHNOLOGY STACK
+
+Use:
+
+* React.js
+* Vite
+* JavaScript
+* Tailwind CSS
+* React Router
+* Lucide React icons
+
+Do not use TypeScript unless absolutely necessary.
+
+Make the project easy for another developer/Codex to understand and extend.
+
+---
+
+# 2. PROJECT GOAL
+
+CivicGuide AI is a citizen-service platform that helps users:
+
+1. Discover government welfare schemes and public services.
+2. Search and filter schemes.
+3. Understand eligibility requirements.
+4. Check their potential eligibility.
+5. Understand required documents.
+6. Follow application procedures.
+7. Interact with an AI-style conversational assistant.
+8. Switch language preferences.
+9. View personalized/recommended schemes.
+
+The interface should feel like a **real digital-governance product**, not a generic chatbot demo.
+
+---
+
+# 3. DESIGN DIRECTION
+
+Create a modern, professional, trustworthy government-tech interface.
+
+Visual style:
+
+* Clean
+* Minimal
+* Accessible
+* Professional
+* Modern
+* Friendly
+* Trustworthy
+
+Use a light interface with:
+
+* White backgrounds
+* Deep blue as the primary brand colour
+* Green for successful eligibility/status
+* Soft grey backgrounds
+* Subtle borders
+* Moderate rounded corners
+* Minimal shadows
+* Clear typography
+* Good spacing
+* Accessible contrast
+
+Avoid:
+
+* Neon colours
+* Excessive gradients
+* Overly futuristic AI designs
+* Excessive animations
+* Glassmorphism everywhere
+* Huge decorative graphics
+* A UI that looks like a ChatGPT clone
+
+Use subtle animations only where they improve UX.
+
+---
+
+# 4. BRANDING
+
+Product name:
+
+**CivicGuide AI**
+
+Tagline:
+
+**Your AI-powered guide to government services.**
+
+Logo:
+
+Create a simple text/icon-based logo using Lucide icons such as Landmark, ShieldCheck, or HandHelping.
+
+Do not use copyrighted logos.
+
+The brand should appear consistently throughout the application.
+
+---
+
+# 5. RESPONSIVENESS
+
+The application must work properly on:
+
+* Desktop
+* Laptop
+* Tablet
+* Mobile
+
+Do not simply shrink the desktop UI.
+
+Create proper responsive layouts.
+
+On mobile:
+
+* Navigation should collapse into a mobile menu.
+* Cards should stack.
+* Chat should use the full available width.
+* Forms should become single-column.
+* Tables should become mobile-friendly cards where appropriate.
+
+---
+
+# 6. APPLICATION ROUTES
+
+Create these routes:
+
+/                  → Landing Page
+/login             → Login
+/register          → Register
+/dashboard         → Dashboard
+/assistant         → AI Assistant
+/schemes           → Scheme Explorer
+/schemes/:id       → Scheme Details
+/eligibility       → Eligibility Checker
+/documents         → Document Guide
+/application       → Application Guide
+/profile            → User Profile
+
+All navigation should work using React Router.
+
+---
+
+# 7. LANDING PAGE
+
+Create a polished landing page.
+
+## Hero section
+
+Display:
+
+CivicGuide AI
+
+"Your AI-powered guide to government services."
+
+Supporting text:
+
+"Discover government schemes, understand eligibility, prepare documents, and get step-by-step application guidance — all through one simple platform."
+
+Buttons:
+
+[Get Started]
+
+[Explore Schemes]
+
+Add a subtle illustration using icons/cards rather than stock images.
+
+Show a small trust-oriented message:
+
+"Making public services easier to understand and access."
+
+---
+
+## Features section
+
+Create feature cards for:
+
+### Scheme Discovery
+
+Find government schemes relevant to your needs.
+
+### Eligibility Assistance
+
+Understand which schemes you may qualify for.
+
+### Document Guidance
+
+Know what documents are required before applying.
+
+### Application Guidance
+
+Follow simple step-by-step application instructions.
+
+### Multilingual Support
+
+Access assistance in your preferred language.
+
+### AI Assistance
+
+Ask questions naturally and receive contextual guidance.
+
+---
+
+## How it works
+
+Show 4 steps:
+
+1. Tell us what you need
+2. Discover relevant schemes
+3. Check your eligibility
+4. Follow the application guidance
+
+Use a clean visual stepper/timeline.
+
+---
+
+## CTA section
+
+"Find the support you're looking for."
+
+Button:
+
+[Start with CivicGuide AI]
+
+---
+
+## Footer
+
+Include:
+
+CivicGuide AI
+
+"AI-powered assistance for easier access to public services."
+
+Links:
+
+Home
+Schemes
+Eligibility
+Assistant
+About
+
+Disclaimer:
+
+"CivicGuide AI provides informational guidance. Eligibility and application requirements should always be verified through the official government portal."
+
+---
+
+# 8. LOGIN PAGE
+
+Create a professional login page.
+
+Fields:
+
+Email
+Password
+
+Buttons:
+
+[Login]
+
+[Continue with Demo]
+
+Link:
+
+"Don't have an account? Create one"
+
+Since there is no backend, login should use mock functionality and redirect to /dashboard.
+
+Do not implement real authentication.
+
+Add a small demo-login explanation.
+
+---
+
+# 9. REGISTER PAGE
+
+Fields:
+
+Full Name
+Email
+Password
+Confirm Password
+Preferred Language
+
+Language options:
+
+English
+తెలుగు
+हिंदी
+
+Button:
+
+[Create Account]
+
+For now, registration should be mock functionality and redirect to dashboard.
+
+---
+
+# 10. MAIN NAVIGATION
+
+Create a reusable Navbar/Sidebar component.
+
+Desktop navigation:
+
+CivicGuide AI
+
+Dashboard
+AI Assistant
+Schemes
+Eligibility
+Documents
+Application Guide
+
+Bottom/secondary:
+
+Language selector
+Profile
+Logout
+
+On mobile, use a responsive hamburger menu.
+
+Highlight the active route.
+
+---
+
+# 11. DASHBOARD
+
+Create a polished personalized dashboard.
+
+Header:
+
+"Good morning, User 👋"
+
+Subtitle:
+
+"What would you like help with today?"
+
+Create four primary action cards:
+
+### Find Schemes
+
+"Discover government schemes based on your needs."
+
+Button:
+Explore Schemes
+
+### Check Eligibility
+
+"See which schemes you may qualify for."
+
+Button:
+Check Eligibility
+
+### Document Guide
+
+"Understand the documents you may need."
+
+Button:
+View Documents
+
+### Application Help
+
+"Get step-by-step application guidance."
+
+Button:
+Get Guidance
+
+---
+
+## AI quick prompt section
+
+Create a prominent card:
+
+"Ask CivicGuide AI"
+
+Input:
+
+"What would you like help with?"
+
+Suggested prompts:
+
+* "Find scholarships for students"
+* "What pension schemes are available?"
+* "What documents do I need?"
+* "Show healthcare schemes"
+
+Clicking a prompt should navigate to /assistant and populate the prompt.
+
+---
+
+## Recommended schemes
+
+Display 3–4 scheme cards using mock data.
+
+Each card should show:
+
+Scheme name
+Category
+Short description
+Benefit
+Eligibility summary
+[View Details]
+
+---
+
+## Dashboard statistics
+
+Display small statistics:
+
+Schemes Available
+50+
+Categories
+8
+Languages
+3
+Assistance
+24/7
+
+These are UI demonstration values only.
+
+---
+
+# 12. AI ASSISTANT PAGE
+
+This is one of the most important pages.
+
+Create a polished conversational interface.
+
+Layout:
+
+Left side on desktop:
+Conversation history / recent topics.
+
+Main area:
+Chat conversation.
+
+Header:
+
+CivicGuide AI
+"Your government services assistant"
+
+Show status:
+
+● Online
+
+---
+
+## Initial AI message
+
+Display:
+
+"Hello! I'm CivicGuide AI. I can help you discover government schemes, understand eligibility, prepare documents, and learn how to apply.
+
+What would you like help with today?"
+
+---
+
+## Suggested prompts
+
+Show:
+
+"Find scholarships for students"
+
+"Check my eligibility"
+
+"Find healthcare schemes"
+
+"What documents do I need?"
+
+"How do I apply?"
+
+---
+
+## Chat messages
+
+Create realistic mock conversations.
+
+Example:
+
+User:
+
+"I'm a 20-year-old engineering student. My family income is ₹2 lakh per year. Are there any scholarships I can apply for?"
+
+AI:
+
+"I found 3 schemes that may be relevant to your profile.
+
+1. National Scholarship Example
+2. Higher Education Support Scheme
+3. State Student Assistance Scheme
+
+You appear to meet some of the basic criteria, but additional information may be required to confirm eligibility.
+
+Would you like me to check your eligibility?"
+
+Add buttons:
+
+[Check Eligibility]
+
+[View Schemes]
+
+---
+
+## Chat input
+
+At bottom:
+
+[Ask anything about government services...]
+
+Add:
+
+Send button
+Voice icon placeholder
+Attachment icon placeholder
+
+Do not implement voice or file upload yet.
+
+---
+
+## Important
+
+Make the chat interface ready for future integration with IBM watsonx Assistant.
+
+Create a separate mock assistant/service file instead of putting all responses directly inside UI components.
+
+For example:
+
+src/services/mockAssistant.js
+
+Later this can be replaced with a real API.
+
+---
+
+# 13. SCHEME EXPLORER
+
+Create:
+
+Title:
+
+"Government Schemes"
+
+Subtitle:
+
+"Explore welfare schemes and public services."
+
+Search bar:
+
+"Search schemes..."
+
+Filters:
+
+Category
+State
+Target Group
+Benefit Type
+
+Categories:
+
+All
+Education
+Healthcare
+Agriculture
+Employment
+Housing
+Pension
+Women & Child Welfare
+Business & Entrepreneurship
+
+Create scheme cards.
+
+Each card should contain:
+
+Scheme name
+Category badge
+Description
+Benefit
+Eligibility summary
+Government/Department label
+[View Details]
+
+Add sorting:
+
+Most Relevant
+Recently Updated
+Category
+
+Add pagination or "Load More" UI.
+
+---
+
+# 14. SCHEME DETAILS PAGE
+
+Create a professional details page.
+
+Top:
+
+← Back to Schemes
+
+Scheme Name
+
+Category badge
+
+Short description
+
+Show:
+
+## About
+
+Detailed description.
+
+## Benefits
+
+Display benefit cards.
+
+Example:
+
+Financial Assistance
+₹50,000 per year
+
+---
+
+## Eligibility
+
+Use checkmark-style requirements:
+
+✓ Age requirement
+✓ Student requirement
+✓ Income requirement
+✓ State requirement
+
+Also include:
+
+"Eligibility should be verified using the official scheme guidelines."
+
+---
+
+## Required Documents
+
+Create checklist:
+
+□ Identity document
+□ Income certificate
+□ Educational certificate
+□ Bank account details
+□ Address proof
+
+---
+
+## Application Process
+
+Create numbered timeline:
+
+1. Visit official portal
+2. Create an account
+3. Enter required information
+4. Upload documents
+5. Submit application
+6. Save application/reference number
+
+---
+
+## Important Information
+
+Create warning/info box:
+
+"Application requirements and deadlines may change. Please verify the latest information on the official government portal."
+
+Button:
+
+[Visit Official Portal]
+
+This button should use a placeholder/mock official URL for now.
+
+---
+
+# 15. ELIGIBILITY CHECKER
+
+Create a multi-step or clean single-page form.
+
+Title:
+
+"Eligibility Checker"
+
+Subtitle:
+
+"Tell us a little about yourself to discover potentially relevant schemes."
+
+Fields:
+
+Age
+
+State
+
+Occupation
+
+Annual Family Income
+
+Student Status
+
+Optional:
+Category
+Gender
+Disability Status
+
+Do not ask for unnecessary sensitive information.
+
+Button:
+
+[Check Eligibility]
+
+---
+
+## Results page/state
+
+Display:
+
+"3 schemes may be relevant to you."
+
+Create cards with:
+
+Scheme name
+
+Match indicator:
+
+"92% profile match"
+
+Do NOT describe this as an official eligibility percentage. Label it:
+
+"Profile Match"
+
+Show:
+
+✓ Age requirement
+✓ Student requirement
+✓ Income requirement
+? Additional information needed
+
+Status labels:
+
+Potentially Eligible
+More Information Required
+Does Not Match
+
+Button:
+
+[View Scheme]
+
+---
+
+# 16. DOCUMENT GUIDE
+
+Create page:
+
+"Document Guide"
+
+Subtitle:
+
+"Understand what documents you may need before applying."
+
+Show common document categories:
+
+Identity Proof
+Income Certificate
+Address Proof
+Educational Documents
+Bank Details
+Disability Certificate
+
+Each card should explain:
+
+What it is
+Why it may be needed
+Where it is commonly used
+
+Add:
+
+"Documents vary by scheme. Always check the official requirements."
+
+---
+
+# 17. APPLICATION GUIDE
+
+Create a general application guidance page.
+
+Title:
+
+"Application Guide"
+
+Show a visual process:
+
+1. Find a scheme
+2. Check eligibility
+3. Prepare documents
+4. Visit official portal
+5. Register/Login
+6. Complete application
+7. Upload documents
+8. Submit
+9. Save reference number
+10. Track application
+
+Add an informational disclaimer.
+
+---
+
+# 18. PROFILE PAGE
+
+Create a simple profile dashboard.
+
+Show:
+
+Name
+Email
+State
+Age
+Occupation
+Preferred Language
+
+Section:
+
+"Your preferences"
+
+Language selector.
+
+Section:
+
+"Your recent activity"
+
+Recently viewed schemes
+Recent eligibility checks
+Recent assistant conversations
+
+Use mock data.
+
+---
+
+# 19. MOCK DATA
+
+Create a dedicated data directory:
+
+src/data/
+
+Create:
+
+schemes.js
+
+Include approximately 10 realistic mock schemes.
+
+IMPORTANT:
+
+Clearly structure the data so it can later be replaced with real government scheme data.
+
+Each scheme object should have:
+
+id
+name
+category
+description
+department
+benefits
+eligibility
+documents
+applicationSteps
+officialUrl
+lastVerified
+
+Use clearly marked fictional/mock scheme names if real government information is not being verified.
+
+Do not invent real government URLs.
+
+Use placeholder URLs such as:
+
+"https://example.gov.in"
+
+until real verified URLs are added later.
+
+---
+
+# 20. COMPONENT STRUCTURE
+
+Create reusable components.
+
+Suggested structure:
+
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── Sidebar.jsx
+│   ├── Footer.jsx
+│   ├── SchemeCard.jsx
+│   ├── SchemeBadge.jsx
+│   ├── EligibilityCard.jsx
+│   ├── ChatMessage.jsx
+│   ├── ChatInput.jsx
+│   ├── FeatureCard.jsx
+│   ├── StatCard.jsx
+│   ├── StepIndicator.jsx
+│   └── EmptyState.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Login.jsx
+│   ├── Register.jsx
+│   ├── Dashboard.jsx
+│   ├── Assistant.jsx
+│   ├── Schemes.jsx
+│   ├── SchemeDetails.jsx
+│   ├── Eligibility.jsx
+│   ├── Documents.jsx
+│   ├── ApplicationGuide.jsx
+│   └── Profile.jsx
+│
+├── data/
+│   └── schemes.js
+│
+├── services/
+│   └── mockAssistant.js
+│
+├── utils/
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+
+Keep components modular and reusable.
+
+---
+
+# 21. INTERACTIONS
+
+Implement frontend interactions using local state.
+
+Required:
+
+* Navigation between pages
+* Search schemes
+* Filter schemes
+* View scheme details
+* Eligibility form
+* Mock eligibility results
+* Chat message sending
+* Mock AI responses
+* Suggested prompt buttons
+* Language selector
+* Login/register mock redirect
+* Responsive mobile menu
+* Back navigation
+
+Chat should show a typing indicator before displaying mock AI responses.
+
+---
+
+# 22. ACCESSIBILITY
+
+Make the frontend accessible.
+
+Use:
+
+* Semantic HTML
+* Proper labels
+* Keyboard navigation
+* Good colour contrast
+* Visible focus states
+* Accessible buttons
+* Alt text where applicable
+* Clear error messages
+
+---
+
+# 23. ERROR/EMPTY STATES
+
+Create polished states for:
+
+* No schemes found
+* Empty chat
+* Invalid eligibility form
+* Missing form fields
+* Loading
+* No recent activity
+
+Do not leave blank screens.
+
+---
+
+# 24. CODE QUALITY
+
+Follow these rules:
+
+* Keep components small.
+* Avoid duplicated UI code.
+* Use reusable components.
+* Keep mock data separate from components.
+* Keep mock service logic separate from UI.
+* Use meaningful variable names.
+* Add comments only where useful.
+* Do not hardcode the same data repeatedly.
+* Do not create unnecessary dependencies.
+* Keep the project easy for another developer to extend.
+
+---
+
+# 25. FUTURE BACKEND COMPATIBILITY
+
+Structure the project so the frontend can later communicate with:
+
+React
+↓
+REST API
+↓
+Python Flask backend
+↓
+MongoDB
+↓
+Eligibility Engine
+↓
+IBM watsonx Assistant
+
+For now, mock these services.
+
+Do not implement the backend.
+
+---
+
+# 26. FINAL QUALITY REQUIREMENT
+
+The finished application should look like a **real production-style prototype** suitable for demonstrating a B.Tech final-year/college project.
+
+It should NOT look like:
+
+* A basic student CRUD application
+* A generic admin dashboard
+* A ChatGPT clone
+* A template with random components
+
+It should feel like a coherent product called **CivicGuide AI**.
+
+Prioritize:
+
+1. Excellent UI/UX
+2. Clear information architecture
+3. Consistent design
+4. Responsive behaviour
+5. Realistic government-service workflows
+6. Clean React architecture
+7. Easy future backend integration
+
+---
+
+# 27. BEFORE FINISHING
+
+Test every route and make sure there are no broken links.
+
+Verify:
+
+* All navigation works.
+* All buttons have meaningful actions.
+* Scheme search works.
+* Scheme filtering works.
+* Scheme details work.
+* Eligibility form works.
+* Mock results work.
+* Chat works.
+* Suggested prompts work.
+* Login/register redirects work.
+* Mobile navigation works.
+* No console errors.
+* No broken imports.
+* No missing components.
+
+Run the application and fix any errors before considering the frontend complete.
+
+Finally, provide a clean README explaining:
+
+* Project purpose
+* Features
+* Tech stack
+* Project structure
+* How to run locally
+* Current limitations
+* Future backend integration plan

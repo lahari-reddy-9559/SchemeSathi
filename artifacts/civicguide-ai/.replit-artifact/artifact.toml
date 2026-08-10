@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "CivicGuide AI"
+description = "A polished frontend prototype for discovering government schemes, checking potential eligibility, preparing documents, and getting step-by-step application guidance through an AI-style assistant."
+version = "1.0.0"
+id = "artifacts/civicguide-ai"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25077
+
+[services.development]
+run = "pnpm --filter @workspace/civicguide-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/civicguide-ai", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/civicguide-ai/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25077"
+BASE_PATH = "/"
